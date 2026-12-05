@@ -1,0 +1,33 @@
+slices: 397 | missing masks: 0 | split: holdout
+device: cpu | cam size: 224
+loaded mobilenet_v3_small
+loaded efficientnet_b0
+loaded shufflenet_v2_x1_0
+  16/397 slices
+  32/397 slices
+  48/397 slices
+  64/397 slices
+  80/397 slices
+  96/397 slices
+  112/397 slices
+  128/397 slices
+  144/397 slices
+  160/397 slices
+  176/397 slices
+  192/397 slices
+  208/397 slices
+  224/397 slices
+  240/397 slices
+  256/397 slices
+  272/397 slices
+  288/397 slices
+  304/397 slices
+  320/397 slices
+  336/397 slices
+  352/397 slices
+  368/397 slices
+  384/397 slices
+  397/397 slices
+prediction agreement with ensemble_holdout_probs.csv: 0.997 (n=397)
+
+written to C:\Users\shiku\Desktop\brisc_pipeline\gradcam

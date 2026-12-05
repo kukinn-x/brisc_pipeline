@@ -1,0 +1,128 @@
+{
+  "split": "holdout",
+  "n_slices": 397,
+  "img_size": 224,
+  "models": [
+    "mobilenet_v3_small",
+    "efficientnet_b0",
+    "shufflenet_v2_x1_0"
+  ],
+  "metric_means": {
+    "mobilenet_v3_small": {
+      "n_tumour": 316,
+      "mass_in_mask": 0.06380875956597618,
+      "mass_in_mask_ci95": [
+        0.0557205022761608,
+        0.07218400356253576
+      ],
+      "chance_mass": 0.019689490461928444,
+      "mask_lift": 2.8679850157544466,
+      "mask_lift_ci95": [
+        2.7183691136338974,
+        3.0170299645859178
+      ],
+      "top_area_precision": 0.22335081545005545,
+      "pointing": 0.2911392405063291,
+      "iou": 0.1310626589163972,
+      "dice": 0.19846977477478583,
+      "bg_mass": 0.32339188343516867,
+      "bg_area": 0.6119322011834797,
+      "border_mass": 0.1246800660829808,
+      "cam_area": 0.19208903646506073,
+      "bg_mass_no_tumor": 0.7497815623835187,
+      "bg_area_no_tumor": 0.5961007377488032,
+      "border_mass_no_tumor": 0.5286721870161432,
+      "accuracy": 0.9798488664987406
+    },
+    "efficientnet_b0": {
+      "n_tumour": 316,
+      "mass_in_mask": 0.0996495653462252,
+      "mass_in_mask_ci95": [
+        0.08781517812227846,
+        0.11241921071543881
+      ],
+      "chance_mass": 0.019689490461928444,
+      "mask_lift": 4.6023916045740005,
+      "mask_lift_ci95": [
+        4.362124187903692,
+        4.853113916222068
+      ],
+      "top_area_precision": 0.29719090647016694,
+      "pointing": 0.31645569620253167,
+      "iou": 0.16892349817592633,
+      "dice": 0.2500480370478977,
+      "bg_mass": 0.23500352191459237,
+      "bg_area": 0.6119322011834797,
+      "border_mass": 0.056685283527359055,
+      "cam_area": 0.1424863594072914,
+      "bg_mass_no_tumor": 0.280542452098232,
+      "bg_area_no_tumor": 0.5961007377488032,
+      "border_mass_no_tumor": 0.1214925673919383,
+      "accuracy": 0.9874055415617129
+    },
+    "shufflenet_v2_x1_0": {
+      "n_tumour": 316,
+      "mass_in_mask": 0.0725700938859966,
+      "mass_in_mask_ci95": [
+        0.0653459891825699,
+        0.08008064324050682
+      ],
+      "chance_mass": 0.019689490461928444,
+      "mask_lift": 3.941298082322167,
+      "mask_lift_ci95": [
+        3.7984491668602267,
+        4.10129226285733
+      ],
+      "top_area_precision": 0.19506036507843402,
+      "pointing": 0.20569620253164558,
+      "iou": 0.10166120389701944,
+      "dice": 0.17239588351528254,
+      "bg_mass": 0.23643288035174853,
+      "bg_area": 0.6119322011834797,
+      "border_mass": 0.03284892568849282,
+      "cam_area": 0.18044332052441228,
+      "bg_mass_no_tumor": 0.4648759677150881,
+      "bg_area_no_tumor": 0.5961007377488032,
+      "border_mass_no_tumor": 0.1719388610870969,
+      "accuracy": 0.982367758186398
+    },
+    "soft_vote": {
+      "n_tumour": 316,
+      "mass_in_mask": 0.07369606242625971,
+      "mass_in_mask_ci95": [
+        0.06563722708389633,
+        0.08242185633813921
+      ],
+      "chance_mass": 0.019689490461928444,
+      "mask_lift": 3.538796053448862,
+      "mask_lift_ci95": [
+        3.4078368679659707,
+        3.670120909700595
+      ],
+      "top_area_precision": 0.28089451702811025,
+      "pointing": 0.2911392405063291,
+      "iou": 0.13695537650241807,
+      "dice": 0.21133111194671605,
+      "bg_mass": 0.27379876405424025,
+      "bg_area": 0.6119322011834797,
+      "border_mass": 0.07788185254226891,
+      "cam_area": 0.1886888532113795,
+      "bg_mass_no_tumor": 0.47544490194647154,
+      "bg_area_no_tumor": 0.5961007377488032,
+      "border_mass_no_tumor": 0.2413208698505435,
+      "accuracy": 0.9924433249370277
+    }
+  },
+  "verdict": {
+    "overall": "partial",
+    "by_class": {
+      "glioma": "weak",
+      "meningioma": "strong",
+      "pituitary": "weak"
+    },
+    "artefact_low_for_best_model": true,
+    "n_errors_scored": 3
+  },
+  "mask_metric_slices": 316,
+  "agreement_with_q2_table": 0.9974811083123426
+}

@@ -1,0 +1,9 @@
+true,pred,count,rate_of_true_class
+glioma,meningioma,8,0.0209
+meningioma,pituitary,8,0.0181
+pituitary,meningioma,7,0.0159
+no_tumor,meningioma,5,0.0155
+meningioma,glioma,2,0.0045
+glioma,pituitary,1,0.0026
+pituitary,glioma,1,0.0023
+meningioma,no_tumor,1,0.0023

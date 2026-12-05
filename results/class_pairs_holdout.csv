@@ -1,0 +1,3 @@
+true,pred,count,rate_of_true_class
+pituitary,meningioma,1,0.0092
+no_tumor,meningioma,1,0.0123

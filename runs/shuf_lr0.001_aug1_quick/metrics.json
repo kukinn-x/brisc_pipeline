@@ -1,0 +1,89 @@
+{
+  "config": {
+    "splits": "C:\\Users\\wzy\\Downloads\\brisc_pipeline (1)\\brisc_pipeline\\outputs\\splits.csv",
+    "arch": "shufflenet_v2_x1_0",
+    "lr": 0.001,
+    "wd": 0.0001,
+    "img_size": 224,
+    "aug": 1,
+    "epochs": 2,
+    "patience": 4,
+    "batch": 32,
+    "no_pretrained": false,
+    "workers": 0,
+    "tag": "shuf_lr0.001_aug1_quick",
+    "out": "C:\\Users\\wzy\\Downloads\\brisc_pipeline (1)\\brisc_pipeline\\runs"
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "epochs_run": 2,
+      "best_es_loss": 0.3483,
+      "macro_f1": 0.8651,
+      "accuracy": 0.8553,
+      "auroc": 0.9793,
+      "sec": 31
+    },
+    {
+      "fold": 1,
+      "epochs_run": 2,
+      "best_es_loss": 0.3092,
+      "macro_f1": 0.8815,
+      "accuracy": 0.8805,
+      "auroc": 0.9822,
+      "sec": 33
+    },
+    {
+      "fold": 2,
+      "epochs_run": 2,
+      "best_es_loss": 0.2225,
+      "macro_f1": 0.9085,
+      "accuracy": 0.9085,
+      "auroc": 0.9849,
+      "sec": 34
+    },
+    {
+      "fold": 3,
+      "epochs_run": 2,
+      "best_es_loss": 0.239,
+      "macro_f1": 0.924,
+      "accuracy": 0.9243,
+      "auroc": 0.9889,
+      "sec": 35
+    },
+    {
+      "fold": 4,
+      "epochs_run": 2,
+      "best_es_loss": 0.299,
+      "macro_f1": 0.9244,
+      "accuracy": 0.9243,
+      "auroc": 0.9894,
+      "sec": 35
+    }
+  ],
+  "cv_oof": {
+    "macro_f1": 0.8999292078338323,
+    "accuracy": 0.8985507246376812,
+    "balanced_acc": 0.8974615299035528,
+    "auroc_ovr_macro": 0.9805800896127959,
+    "auroc_ovr_per_class": [
+      0.986301102504272,
+      0.9662727973285384,
+      0.9906026525283151,
+      0.9791438060900576
+    ]
+  },
+  "holdout": {
+    "macro_f1": 0.9438148764893037,
+    "accuracy": 0.9445843828715366,
+    "balanced_acc": 0.9389501313239845,
+    "auroc_ovr_macro": 0.9964304018520715,
+    "auroc_ovr_per_class": [
+      0.9990656146179402,
+      0.9936684936684936,
+      0.9993947502548419,
+      0.9935927488670104
+    ]
+  },
+  "note": "Select hyperparameters on cv_oof only. holdout is for final reporting."
+}

@@ -1,0 +1,89 @@
+{
+  "config": {
+    "splits": "C:\\Users\\wzy\\Downloads\\brisc_pipeline (1)\\brisc_pipeline\\outputs\\splits.csv",
+    "arch": "efficientnet_b0",
+    "lr": 0.001,
+    "wd": 0.0001,
+    "img_size": 224,
+    "aug": 0,
+    "epochs": 15,
+    "patience": 4,
+    "batch": 32,
+    "no_pretrained": false,
+    "workers": 0,
+    "tag": "eff_lr0.001_aug0",
+    "out": "C:\\Users\\wzy\\Downloads\\brisc_pipeline (1)\\brisc_pipeline\\runs"
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "epochs_run": 15,
+      "best_es_loss": 0.0542,
+      "macro_f1": 0.9704,
+      "accuracy": 0.9686,
+      "auroc": 0.9979,
+      "sec": 144
+    },
+    {
+      "fold": 1,
+      "epochs_run": 9,
+      "best_es_loss": 0.0376,
+      "macro_f1": 0.9593,
+      "accuracy": 0.9591,
+      "auroc": 0.999,
+      "sec": 91
+    },
+    {
+      "fold": 2,
+      "epochs_run": 8,
+      "best_es_loss": 0.0694,
+      "macro_f1": 0.9641,
+      "accuracy": 0.9621,
+      "auroc": 0.9981,
+      "sec": 80
+    },
+    {
+      "fold": 3,
+      "epochs_run": 12,
+      "best_es_loss": 0.029,
+      "macro_f1": 0.9877,
+      "accuracy": 0.9874,
+      "auroc": 0.9951,
+      "sec": 118
+    },
+    {
+      "fold": 4,
+      "epochs_run": 14,
+      "best_es_loss": 0.0089,
+      "macro_f1": 0.9941,
+      "accuracy": 0.9937,
+      "auroc": 0.9995,
+      "sec": 136
+    }
+  ],
+  "cv_oof": {
+    "macro_f1": 0.9751764372085343,
+    "accuracy": 0.9741650913673598,
+    "balanced_acc": 0.9748580812404475,
+    "auroc_ovr_macro": 0.9976971305645299,
+    "auroc_ovr_per_class": [
+      0.9985687395366186,
+      0.9962289316129542,
+      0.9986606398768185,
+      0.9973302112317279
+    ]
+  },
+  "holdout": {
+    "macro_f1": 0.9977268500340972,
+    "accuracy": 0.9974811083123426,
+    "balanced_acc": 0.9977064220183487,
+    "auroc_ovr_macro": 0.9999841611796887,
+    "auroc_ovr_per_class": [
+      1.0,
+      0.9999684999684999,
+      0.999968144750255,
+      1.0
+    ]
+  },
+  "note": "Select hyperparameters on cv_oof only. holdout is for final reporting."
+}
